@@ -55,6 +55,10 @@ bun run seed:demo
 
 Then open http://localhost:3333 in your browser to explore the kanban board and sprint views.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/yuvalsuede-claudia).
+
 ## Screenshots
 
 ### Task Board
